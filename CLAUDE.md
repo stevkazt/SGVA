@@ -46,3 +46,10 @@ Todos los commits deben seguir el formato **Conventional Commits** en español:
 
 ## Restricción sobre la carpeta `docs/`
 - NO leer ni analizar ningún archivo dentro de la carpeta `docs/`, salvo que el usuario lo indique de forma explícita en el prompt.
+
+## Git: siempre sincronizado con GitHub
+- Commit tras cada cambio comprobado y push enseguida: al cerrar una sesión nada debe existir solo en este Mac (ni commits sin subir ni trabajo sin commitear).
+- A `main` solo llega trabajo que el usuario aprobó. Lo que aún no está aprobado va en su propia rama (p. ej. `wip/<tema>`), que también se sube a GitHub. Merge a `main` y push solo con el OK del usuario.
+- Nunca commitear secretos (.env, llaves, tokens, contraseñas, credenciales): revisar `git status` y el diff antes de cada commit y mantenerlos en `.gitignore`.
+- Nunca hacer force-push ni reescribir `main` sin el OK explícito del usuario.
+- Si el repo no tiene remote en GitHub, decirlo y preguntar antes de crear uno (privado por defecto).
